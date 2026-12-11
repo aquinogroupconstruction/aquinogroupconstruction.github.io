@@ -1,0 +1,11 @@
+:root{--azul:#0b2a4a;--turq:#14b8a6;--gris:#5b6675}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Segoe UI,Roboto,Arial,sans-serif;color:#1d2733;line-height:1.6;background:#f6f8fa}
+header{background:var(--azul);color:#fff;padding:18px 6vw;display:flex;align-items:center;gap:14px}
+header img{height:46px}header b{font-size:1.1rem;letter-spacing:.5px}
+nav{margin-left:auto}nav a{color:#cfe;margin-left:18px;text-decoration:none;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:40px 6vw 60px}
+h1{color:var(--azul);font-size:2rem;margin:.2em 0}h2{color:var(--azul);margin-top:1.8em}
+.tarjetas{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:24px 0}
+.tarjeta{background:#fff;border-radius:12px;padding:18px;border-top:4px solid var(--turq);box-shadow:0 2px 8px #0001}
+.redes a{display:inline-block;margin:6px 10px 0 0;padding:10px 16px;background:var(--turq);color:#fff;border-radius:8px;text-decoration:none}
+footer{text-align:center;color:var(--gris);font-size:.85rem;padding:24px}
